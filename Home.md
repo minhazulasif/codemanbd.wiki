@@ -70,10 +70,15 @@ Most intaractive features of Minhazul asif he created a best 24/7 roster wise su
 ⚙️ CODEMANBD Support Formation & Way to get support 
 ---------------------------
 1. www.codemanbd.com/support  ::  
-All In One Link | Category wise Direct Support At Codemanbd Support Site(Freelacing | Domain | Admission | Job Support)
+***
+
+All In One Link | Category wise Direct Support 
+Types Of Support: Freelacing | Domain | Admission | Job Support | Freelancing account support
 |
 2. https://fb.com/groups/CodemanbdOnlineSupportCommunity/  ::
 ---------------------------
+***
+
 CMBD Support Community, when students have time  want some suggestions based comments they post here. 
 and some talents reply and give suggestions, post writer have to allocate 5 points by whom he get most closest help & close the issue  Based on points each month we award one "BEST SUPPORT PROVIDER OF THE MONTH"
 |
@@ -81,39 +86,57 @@ Based on points each month we award one "BEST SUPPORT PROVIDER OF THE MONTH"
 |
 3. m.me/CodemanbdOnlineSupport  ::  
 ---------------------------
+
+***
 DURING fiverr crash crash students get direct client communication/ job/ account related support from us 
 |
 4. m.me/CodemanBD  :  
 ---------------------------
+
+***
 Codemanbd Inbox Support for anyone - any query 
 |
 5. m.me/codemanbdadmission  : 
 ---------------------------
+
+***
 Codemanbd Admission Inbox Support for anyone - general & admission & course query 
 |
 6. Founder & Lead Instructor Minhazul Asif's Inbox : for any query 
 ------------------------------------------------------
+
+***
 |
 7. Batch Group & Chat & Dedicated Student Affairs Support : 
 ------------------------------------------------------
+
+***
 During course assignments & content related support given by 1 dedicated "student affairs" & also Each batch has a chat group & facebook group where only admitted studnts are added / during course they get support from there 
 |
 8. Group Leaders (Class Rep(CR) - Class Manager(CM) - Technical Leaders(TL) - Note Keepers(NK) - Group Leaders(GL) & AGL : 
 ---------------------------------------------------------------------------------
+
+***
 THEY are elected by direct students vote and they are liable for each students followups as for each position they have some fixed tasks and monthly followups
 |
 9. Call Us Any Time :: 
 ---------------------------
+
+***
 For freelancing/ job/ market accounts / admission these numbers are open 24 hrs 01701-053412, 01571-750646, 01880-073036, 01937-481330, 01770-721883, 01303-317139,  01721-778176, 01871-993300
 |
 |
 
 CodemanBD Success Stories
 ---------------------------
+
+***
 https://www.facebook.com/groups/CodemanbdSuccessStories
 
 actually is created for CodemanBD's student's freelancing success sharing group. The motto is - 
 ------------------------------------------------------
+
+***
 # To motivate new freelancers, 
 To get inspiration to the job winner(CodemanBD students) and 
 after successful job completion, we motivate here for awesome review & rating from freelancing the clients by posting - 1st job completion banners - 5 -10- 50 job completion banner 
