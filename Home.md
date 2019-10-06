@@ -43,11 +43,18 @@ Biggest entrepreneur, Minhazul Asif Founded CodemanBD in 2017 and he trained 230
 Most intaractive features of Minhazul asif he created a best 24/7 roster wise suport team who are waiting to give any client/job/ account related support ! 
 
 |
+***
+
 ***  1900+ videos vault (Youtube channel: www.youtube.com/c/minhazulasifislam
+***
+
 *** CMBD Success Stories : https://www.facebook.com/groups/CodemanbdSuccessStories/
+***
+
 |
 ⚜️ 11 factors of cmbd behind the huge success 
----------------------------
+***
+
 1. NEW & TARGET CLASS CONTENT WITH LESS COMPETITION 
 2. LIVE SUPPORT ANYTIME
 3. BIGGEST VIDEO RESOURCES!
