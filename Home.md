@@ -2,11 +2,13 @@ Welcome to the codemanbd wiki!
 
 ⚙️Get Connected With CodemanBD All Platforms: 
 ---------------------------
-[CMBD platforms](https://tutorial.codemanbd.com/platforms/)
+CMBD ALL PLATFORMS: https://tutorial.codemanbd.com/platforms/
 
 CodemanBD Success Stories
 ---------------------------
-[Codemanbd Success Stories](https://www.facebook.com/groups/CodemanbdSuccessStories)
+See Our Talents Success : https://www.facebook.com/groups/CodemanbdSuccessStories
+
+
 Minhazul Asif(Founder & Lead Instructor, CodemanBD)
 =======================
 
